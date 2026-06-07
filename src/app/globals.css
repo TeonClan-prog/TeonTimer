@@ -3,8 +3,9 @@
 @tailwind utilities;
 
 body {
-  background: #0b0b0b;
-  color: white;
+  /* Mengubah ke Midnight Navy (Biru Dongker Gelap) */
+  background: #13305a;
+  color: #e2e8f0; /* Teks diubah sedikit ke off-white agar tidak terlalu silau */
   /* Font Inter dari layout.js */
   font-family: var(--font-inter), ui-sans-serif, system-ui;
   -webkit-font-smoothing: antialiased;
@@ -17,11 +18,13 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #000;
+  /* Latar scrollbar dibuat sedikit lebih gelap dari background utama */
+  background: #020c1b; 
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #7f1d1d; /* Warna merah gelap sesuai tema */
+  /* Thumb Biru Neon / Cyan tetap dipertahankan karena cocok dengan Navy */
+  background: #0891b2; 
   border-radius: 10px;
 }
 
@@ -31,9 +34,8 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-/* Animasi Tambahan: Pulse Merah Kustom */
-/* Jika kamu ingin efek berdenyut yang lebih "tegas" untuk tombol Invasion */
-@keyframes pulse-red-custom {
+/* Animasi Tambahan: Pulse Cyan Kustom */
+@keyframes pulse-cyan-custom {
   0%, 100% {
     opacity: 1;
     transform: scale(1);
@@ -41,10 +43,13 @@ body {
   50% {
     opacity: 0.8;
     transform: scale(0.98);
-    box-shadow: 0 0 12px rgba(220, 38, 38, 0.5);
+    /* Cahaya Biru Neon */
+    box-shadow: 0 0 12px rgba(6, 182, 212, 0.5); 
   }
 }
 
 .animate-invasion-pulse {
-  animation: pulse-red-custom 2s infinite ease-in-out;
+  animation: pulse-cyan-custom 2s infinite ease-in-out;
+  /* Optimasi GPU agar animasi berdenyut sangat mulus di monitor refresh rate tinggi */
+  will-change: transform, opacity, box-shadow;
 }

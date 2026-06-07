@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import { Inter, JetBrains_Mono } from "next/font/google";
 import "@/app/globals.css";
 import Header from "@/components/layout/Header";
-import Footer from "@/components/layout/Footer"; // ✅ IMPORT FOOTER
+import Footer from "@/components/layout/Footer"; 
 import { SoundProvider } from "@/context/SoundContext";
 import { InvasionProvider } from "@/context/InvasionContext";
 import AuthProvider from "@/context/AuthProvider";
@@ -27,8 +27,8 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      {/* ✅ TAMBAHKAN flex flex-col min-h-screen AGAR FOOTER DI BAWAH */}
-      <body className={`${inter.variable} ${mono.variable} bg-black text-white antialiased font-sans font-medium flex flex-col min-h-screen`}>
+      {/* ✅ HAPUS bg-black dan text-white agar mengikuti globals.css */}
+      <body className={`${inter.variable} ${mono.variable} antialiased font-sans font-medium flex flex-col min-h-screen`}>
         <AuthProvider>
           <TimeSync /> 
           
@@ -41,12 +41,12 @@ export default function RootLayout({ children }) {
                   <Header />
                 </Suspense>
                 
-                {/* ✅ UBAH min-h-screen MENJADI flex-grow */}
+                {/* Main Content */}
                 <main className="flex-grow">
                   {children}
                 </main>
 
-                {/* ✅ PASANG FOOTER */}
+                {/* Footer */}
                 <Footer />
 
               </InvasionProvider>
