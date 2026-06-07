@@ -20,8 +20,8 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata = {
-  title: "Kain 3",
-  description: "Boss Timer DOGE2",
+  title: "L2M Boss Timer",
+  description: "Boss Timer l2m",
 };
 
 export default function RootLayout({ children }) {

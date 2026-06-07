@@ -7,7 +7,7 @@ export default function Footer() {
         
         {/* Teks Copyright Utama */}
         <p className="text-[10px] sm:text-[11px] text-zinc-500 font-mono tracking-widest uppercase">
-          &copy; {currentYear} <span className="text-red-600 font-black">DOGE 2</span> BOSS TIMER. ALL RIGHTS RESERVED.
+          &copy; {currentYear} <span className="text-red-600 font-black">L2M</span> BOSS TIMER. ALL RIGHTS RESERVED.
         </p>
         
         {/* Sub-teks */}
